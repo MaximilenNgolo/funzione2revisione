@@ -1,4 +1,122 @@
-let scelta;
+function playGame(tiri) {
+    let player1 =0;
+    let player2 =0;
+
+    for (let i = 0; i < tiri; i++) {
+        let player1Roll = Math.floor(Math.random() *6) + 1;
+
+         let player2Roll = Math.floor(Math.random() *6) + 1;
+
+         player1 =player1 + player1Roll;
+         player2 = player2 + player2Roll
+        
+    }
+
+    if (player1 > player2) {
+        return `player1 ha vinto con un punteggio pari a ${player1}`
+        
+    }else if (player2 > player1) {
+
+          return `player2 ha vinto con un punteggio pari a ${player2}`
+
+
+        
+    }else{
+        return `pareggio con un punteggio con un punteggio ${player1}`
+    }
+    
+}
+
+
+
+
+let tiri = Number(prompt(`quanti tiri devono effetuare i giocatori`))
+
+let result = playGame(tiri);
+
+console.log(result);
+
+
+
+
+
+
+
+
+
+
+
+
+/* let array_1 = [
+  ['un', 'per', 'incatenarli.'],
+  ['Anello', 'trovarli,'],
+  ['ghermirli', 'e'],
+  ['gondor', 'mark'],
+];
+
+let array_2 = [
+  [['trovarli,']],
+  ['tu,', 'sciocchi'],
+  ['tu,', 'sciocchi', ['padron', 'Sauron']],
+  ['nel', ['fuggite', 'gandalf']],
+  [['domarli,', 'passare'], 'buio']
+];
+
+
+
+console.log(
+    array_1[0][0],
+    array_1[1][0],
+    array_1[0][1],
+    array_2[4][0][0],
+    array_1[0][0],
+    array_1[1][0],
+    array_1[0][1],
+    array_1[1][1],
+    array_1[0][0],
+    array_1[1][0],
+    array_1[0][1],
+    array_1[2][0],
+     array_1[2][1],
+     array_2[3][0],
+     array_2[4][1],
+     array_1[0][2]
+
+
+);
+ */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* let scelta;
 
 
 do{
@@ -23,7 +141,7 @@ do{
             
             break;
     }
-}while (scelta < 1 || scelta > 3)
+}while (scelta < 1 || scelta > 3) */
 
 
 
