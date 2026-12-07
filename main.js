@@ -1,4 +1,35 @@
 function kolbe(n) {
+    n = prompt(`inserisci il numero`)
+    if (n < 9) {
+        return`1 cifra`
+        
+    } else if (n<100){
+        return`2 cifre`
+    } else if ( n < 1000){
+        return `3 cifre`
+    } else if ( n < 20000){
+        return `4 cifre`
+    } else {
+        return`numero troppo grande`
+    }
+    
+}
+
+n = 20;
+
+console.log(kolbe(n));
+
+
+
+
+
+
+
+
+
+
+
+/* function kolbe(n) {
     for (let i = 0; i <= n; i++) {
         if (i % 15 == 0 ) {
             console.log(`fizzbuzz`);
@@ -26,7 +57,7 @@ function kolbe(n) {
 
 kolbe(200)
 
-
+ */
 
 
 
