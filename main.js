@@ -1,4 +1,31 @@
-function kolbe(n) {
+function isPalindromo(letter) {
+    letter = letter .replace(/\W/g, "");
+    let kolbe = letter .split ('').reverse().join('')
+
+    if (letter == kolbe){
+        return true
+    } else{
+        return false
+    }
+    
+}
+
+
+
+console.log(isPalindromo('kayak'));
+
+
+
+
+
+
+
+
+
+
+
+
+/* function kolbe(n) {
     n = prompt(`inserisci il numero`)
     if (n < 9) {
         return`1 cifra`
@@ -19,7 +46,7 @@ n = 20;
 
 console.log(kolbe(n));
 
-
+ */
 
 
 
